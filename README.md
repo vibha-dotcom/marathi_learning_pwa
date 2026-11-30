@@ -4,8 +4,10 @@ A Duolingo-style Marathi learning game that works offline and installs like an a
 
 [Try the live demo](https://vibha-dotcom.github.io/marathi_learning_pwa/)
 
-<img width="444" height="434" alt="image" src="https://github.com/user-attachments/assets/32bcb9cc-2914-42c0-a00e-7286ffc90732" />
-<img width="439" height="448" alt="image" src="https://github.com/user-attachments/assets/aef6f64d-9f2b-4e7a-ac9a-1dcc5d1f795f" />
+<img width="365" height="457" alt="image" src="https://github.com/user-attachments/assets/dd2b733b-45f3-4223-9d61-b61e25dea654" />
+
+<img width="368" height="467" alt="image" src="https://github.com/user-attachments/assets/95d3a9e7-c801-41be-a262-1fd05dc4444f" />
+
 <!-- Add 2-3 screenshots here: the level path, a lesson, the finish screen -->
 
 ## Why I built it
